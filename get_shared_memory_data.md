@@ -1,8 +1,11 @@
 Retrieve the data store in shared memory.
 
-Python : `get_shared_memory_data`\
-Julia  : `get_shared_memory_data`\
-Matlab : `get_shared_memory_data`\
+Python : `get_shared_memory_data`
+
+Julia  : `get_shared_memory_data`
+
+Matlab : `get_shared_memory_data`
+
 Wolfram Language (Mathematica): `GetSharedMemoryData`
 
 Java (methods of `SharedMemory`) :
