@@ -1,3 +1,5 @@
+Retrieve the shared memory data as a flattened single dimension array.
+
 Python: `get_shared_memory_flatten_data`
 
 Julia:  `get_shared_memory_flatten_data`
