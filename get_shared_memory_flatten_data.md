@@ -7,9 +7,9 @@ Matlab: `get_shared_memory_flatten_data`
 Wolfram Language (Mathematica): `GetSharedMemoryFlattenData`
 
 Java (methods of `SharedMemory`):
-- getSharedMemoryFlattenDataByte
-- getSharedMemoryFlattenDataShort
-- getSharedMemoryFlattenDataInt
-- getSharedMemoryFlattenDataLong
-- getSharedMemoryFlattenDataFloat
-- getSharedMemoryFlattenDataDouble
+- `getSharedMemoryFlattenDataByte`
+- `getSharedMemoryFlattenDataShort`
+- `getSharedMemoryFlattenDataInt`
+- `getSharedMemoryFlattenDataLong`
+- `getSharedMemoryFlattenDataFloat`
+- `getSharedMemoryFlattenDataDouble`
