@@ -5,7 +5,7 @@ Julia  : `get_shared_memory_data`\
 Matlab : `get_shared_memory_data`\
 Wolfram Language (Mathematica): `GetSharedMemoryData`
 
-Java   :
+Java (methods on `SharedMemory`) :
 - `getSharedMemoryByte1D`
 - `getSharedMemoryShort1D`
 - `getSharedMemoryInt1D`
