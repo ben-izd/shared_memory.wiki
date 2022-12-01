@@ -1,7 +1,7 @@
 # 👋 Welcome to the shared_memory wiki 🧾!
 
 
-here is the list of available functions shared across different languages. Python, Julia, Matlab have the same naming but Wolfram Language (Mathematica) does not support underscore in naming which is mentioned specificly.
+here is the list of available functions shared across different languages. Python, Julia, and Matlab have the same naming but Wolfram Language (Mathematica) follows PascalCase naming due to language limitation and Java due to convention follows camelCase naming.
 
 ## 1️⃣ Initialization
 1. [set_shared_memory_path](https://github.com/ben-izd/shared_memory/wiki/set_shared_memory_path) (setup the shared memory file on disk to store the address)
